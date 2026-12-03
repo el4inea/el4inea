@@ -34,9 +34,9 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=el4ine&show_icons=true&bg_color=FFF5F8&title_color=C982A0&text_color=987D8B&icon_color=D99BB5&border_color=F2D8E3&hide_border=false&rank_icon=github&include_all_commits=true&locale=pt-br" />
+<!-- <img width="48%" src="https://github-readme-stats.vercel.app/api?username=el4ine&show_icons=true&bg_color=FFF5F8&title_color=C982A0&text_color=987D8B&icon_color=D99BB5&border_color=F2D8E3&hide_border=false&rank_icon=github&include_all_commits=true&locale=pt-br" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=el4ine&layout=compact&bg_color=FFF5F8&title_color=C982A0&text_color=987D8B&border_color=F2D8E3&hide_border=false&langs_count=6&locale=pt-br" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=el4ine&layout=compact&bg_color=FFF5F8&title_color=C982A0&text_color=987D8B&border_color=F2D8E3&hide_border=false&langs_count=6&locale=pt-br" /> -->
 
 <br/>
 
